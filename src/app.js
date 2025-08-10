@@ -48,10 +48,11 @@ app.use((req, res, next) => {
 
 // 5. Routes
 // import userRegister from "./route/students.routes.js";
+import adminRoutes from "./routes/admin.routes.js"
 import { errorHandler } from "./middlewares/error.middleware.js";
 // import { registerLimiter } from "./middlewares/rateLimiter.js";
 
-// app.use("/api/v1/student", userRegister);
+app.use("/api/v1", adminRoutes);
 // app.use(registerLimiter);
 app.use(errorHandler);
 
